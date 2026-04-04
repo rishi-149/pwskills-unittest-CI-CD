@@ -22,7 +22,7 @@ on:
 
         - name: install dependencies
           run:
-           pip install pytest
+            pip install pytest
 
 
         - name: execute the test script
