@@ -3,11 +3,10 @@ name: python application test
 on:
   push:
     branches: [ main ]
-
   pull_request:
     branches: [ main ]
 
-    jobs:
+jobs:
       test:
         runs-on: ubuntu-latest
 
